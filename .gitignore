@@ -1,0 +1,4 @@
+sim/robot_arm_with_mixed_rigid_elastic_joints_3dof/slprj
+sim/robot_arm_with_mixed_rigid_elastic_joints_6dof/slprj
+sim/robot_arm_with_mixed_rigid_elastic_joints_3dof/test_*
+sim/robot_arm_with_mixed_rigid_elastic_joints_6dof/test_*
