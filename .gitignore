@@ -1,4 +1,10 @@
 sim/robot_arm_with_mixed_rigid_elastic_joints_3dof/slprj
 sim/robot_arm_with_mixed_rigid_elastic_joints_6dof/slprj
+
 sim/robot_arm_with_mixed_rigid_elastic_joints_3dof/test_*
 sim/robot_arm_with_mixed_rigid_elastic_joints_6dof/test_*
+
+me/elastic_robot_arm/3D_Printing/
+me/variable_stiffness_actuator_1/3D_Printing/
+
+sw/test_data/
